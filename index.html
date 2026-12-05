@@ -1,287 +1,37 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-    <title>Jovana Kondic</title>
-
-    <meta name="author" content="Jovana Kondic">
-    <meta name="description" content="Jovana Kondic — PhD student in EECS at MIT. Research in vision-language models, synthetic data generation, and chart understanding.">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-
-  </head>
-
-  <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-
-          <!-- Header: Name, Bio, Photo, Links -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:top">
-                <p class="name" style="text-align: center;">
-                  Jovana Kondic
-                </p>
-                <p>
-                  I'm a PhD candidate at <a href="https://www.csail.mit.edu/">MIT CSAIL</a>, where I am advised by Dr. <a href="https://audeoliva.com/">Aude Oliva</a>. I've also been fortunate to spend time at the <a href="https://mitibmwatsonailab.mit.edu/">MIT-IBM Watson AI Lab</a>, working with Dr. <a href="https://www.rogerioferis.org/">Rogerio Feris</a>.
-                </p>
-                <p>
-                  Previously, I completed my SM at MIT and my BSE at Princeton.
-                </p>
-                <p style="text-align:center">
-                  <a href="https://www.linkedin.com/in/jovanakondic">LinkedIn</a> &nbsp;/&nbsp;
-                  <a href="https://scholar.google.com/citations?user=CmAO43YAAAAJ&hl=en">Scholar</a> &nbsp;/&nbsp;
-                  <a href="data/JovanaKondic-CV.pdf">CV</a> &nbsp;/&nbsp;
-                  <a href="mailto:jkondic@mit.edu">Email</a>
-                </p>
-                <h2 style="margin-top:24px;">News</h2>
-                <ul>
-                  <li style="margin-bottom:12px;">Our work on ChartNet is featured in <a href="https://news.mit.edu/2026/mit-researchers-teach-ai-models-to-interpret-charts-0603">MIT News</a>!</li>
-                  <li style="margin-bottom:12px;">Honored to be featured in <a href="https://news.mit.edu/2025/charting-the-future-of-ai-from-safer-answers-to-faster-thinking-1106">MIT News</a> alongside the amazing fellow IBM interns I had the chance to work with this summer!</li>
-                  <li>Super excited to be hosting <a href="https://sites.google.com/view/memvis-iccv2025-workshop/home">The First Workshop on Memory and Vision</a> at ICCV 2025! See you in Honolulu!</li>
-                </ul>
-              </td>
-              <td style="padding:2.5%;width:37%;max-width:37%;vertical-align:top">
-                <a href="images/profile.jpg"><img style="width:100%;max-width:100%;object-fit: cover; border-radius: 0;" alt="profile photo" src="images/profile.jpg" class="hoverZoomLink"></a>
-              </td>
-            </tr>
-          </tbody></table>
-
-          <!-- Research Section Header -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Research</h2>
-                <p>
-                  Currently, my research focuses on vision-language models, synthetic data generation, and chart understanding. I also have experience working on AI agents, human-AI interaction, and motion planning and inference.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-
-          <!-- Papers -->
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
-          <!-- ChartNet (2026) -->
-          <tr>
-            <td style="padding:16px;width:20%;vertical-align:top;text-align:center;min-width:240px">
-              <div class="one" style="margin:5px auto 0 auto">
-                <img src='images/chartnet.jpg' width=100%>
-              </div>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:top">
-              <a href="https://arxiv.org/abs/2603.27064">
-                <span class="papertitle">ChartNet: A Million-Scale, High-Quality Multimodal Dataset for Robust Chart Understanding</span>
-              </a>
-              <br>
-              <strong>Jovana Kondic</strong>,
-              P. Li, D. Joshi, I. Sanchez, B. Wiesel, S. Abedin, A. Alfassy, E. Schwartz, D. Caraballo, Y. G. Cinar, F. Scheidegger, S. I. Ross, D. K. I. Weidele, H. Hua, E. Arutyunova, R. Herzig, Z. He, Z. Wang, X. Yu, Y. Zhao, S. Jiang, M. Liu, Q. Lin, P. Staar, L. Lastras, A. Oliva, R. Feris
-              <br>
-              <em>CVPR</em>, 2026
-              <br>
-              <a href="https://arxiv.org/abs/2603.27064">paper</a> &nbsp;/&nbsp;
-              <a href="https://www.docling.ai/blog/20260612_00_chartnet_dataset/">blog</a> &nbsp;/&nbsp;
-              <a href="https://www.youtube.com/watch?v=cXgmUj_4TPo">video</a>
-              <p></p>
-              <p>
-                We contribute the largest and most comprehensive chart understanding dataset to date. Using a code-guided synthesis pipeline, we generate 1.5M chart samples each with five aligned modalities: plotting code, rendered image, data table, natural language summary, and QA pairs with reasoning. A rigorous quality-filtering pipeline ensures diversity is not at the expense of visual fidelity. Fine-tuning on ChartNet consistently improves results across benchmarks, and enables small open-source models to outperform GPT-4o and models alike.
-              </p>
-            </td>
-          </tr>
-
-          <!-- Granite Vision (2025) -->
-          <tr>
-            <td style="padding:16px;width:20%;vertical-align:top;text-align:center;min-width:240px">
-              <div class="one" style="margin:0 auto">
-                <img src='images/granite_vision.jpg' width=100%>
-              </div>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:top">
-              <a href="https://arxiv.org/abs/2502.09927">
-                <span class="papertitle">Granite Vision: A Lightweight, Open-Source Multimodal Model for Enterprise Intelligence</span>
-              </a>
-              <br>
-              Granite Vision Team (including <strong>Jovana Kondic</strong> as Core Contributor)
-              <br>
-              <em>arXiv</em>, 2025
-              <br>
-              <a href="https://arxiv.org/abs/2502.09927">paper</a> &nbsp;/&nbsp;
-              <a href="https://research.ibm.com/blog/granite-vlm">blog</a>
-              <p></p>
-              <p>
-                We release a lightweight, open-source multimodal model built around a 2B-parameter language model, designed for visual document understanding in enterprise settings. Granite Vision achieves strong performance on document extraction from tables, charts, diagrams, and infographics while remaining computationally efficient.
-              </p>
-            </td>
-          </tr>
-
-          <!-- ChartGen (2025) - highlighted -->
-          <tr>
-            <td style="padding:16px;width:20%;vertical-align:top;text-align:center;min-width:240px">
-              <div class="one" style="margin:5px auto 0 auto">
-                <img src='images/chartgen.jpg' width=100%>
-              </div>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:top">
-              <a href="https://arxiv.org/abs/2507.19492">
-                <span class="papertitle">ChartGen: Scaling Chart Understanding Via Code-Guided Synthetic Chart Generation</span>
-              </a>
-              <br>
-              <strong>Jovana Kondic</strong>,
-              P. Li, D. Joshi, Z. He, S. Abedin, J. Sun, B. Wiesel, E. Schwartz, A. Nassar, B. Wu, A. Arbelle, A. Oliva, D. Gutfreund, L. Karlinsky, R. Feris
-              <br>
-              <em>ICCV Workshop on Curated Data for Efficient Learning</em>, 2025
-              <br>
-              <a href="https://arxiv.org/abs/2507.19492">paper</a>
-              <p></p>
-              <p>
-                We present a fully automated synthesis pipeline that uses a VLM to reconstruct seed chart images into executable plotting code, then iteratively augments scripts with a code-oriented LLM to generate diverse synthetic chart-image-code pairs at scale. From just 13K seed images, ChartGen produces 222.5K unique chart image-code pairs across 24 chart types and 11 plotting libraries. We release the pipeline, prompts, and dataset to advance chart understanding research.
-              </p>
-            </td>
-          </tr>
-
-          <!-- Lyfe Agents (2024) -->
-          <tr>
-            <td style="padding:16px;width:20%;vertical-align:top;text-align:center;min-width:240px">
-              <div class="one" style="margin:0 auto">
-                <img src='images/lyfe_agents.jpg' width=100%>
-              </div>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:top">
-              <a href="https://arxiv.org/abs/2310.02172">
-                <span class="papertitle">Lyfe Agents: Generative Agents for Low-Cost Real-Time Social Interactions</span>
-              </a>
-              <br>
-              K. I. Zhao, M. Naim, <strong>Jovana Kondic</strong>, M. Ernesto Cortes, J. Ge, S. Luo, G. R. Yang, A. Ahn
-              <br>
-              <em>arXiv</em>, 2024
-              <br>
-              <a href="https://arxiv.org/abs/2310.02172">paper</a>
-              <p></p>
-              <p>
-                We introduce Lyfe Agents, LLM-powered autonomous agents for real-time social interaction in virtual environments. Using an option-action framework, asynchronous self-monitoring, and a prioritized memory system, Lyfe Agents operate at 10&ndash;100x lower computational cost than existing alternatives while maintaining sophisticated social behaviors like collaborative problem-solving.
-              </p>
-            </td>
-          </tr>
-
-          <!-- Empowering biomedical discovery (2024) -->
-          <tr>
-            <td style="padding:16px;width:20%;vertical-align:top;text-align:center;min-width:240px">
-              <div class="one" style="margin:0 auto">
-                <img src='images/biomedical_agents.jpg' width=100%>
-              </div>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:top">
-              <a href="https://www.cell.com/cell/fulltext/S0092-8674(24)01070-5">
-                <span class="papertitle">Empowering Biomedical Discovery with AI Agents</span>
-              </a>
-              <br>
-              S. Gao, A. Fang, Y. Huang, V. Giunchiglia, A. Noori, J. R. Schwarz, Y. Ektefaie, <strong>Jovana Kondic</strong>, M. Zitnik
-              <br>
-              <em>Cell</em>, 2024
-              <br>
-              <a href="https://www.cell.com/cell/fulltext/S0092-8674(24)01070-5">paper</a>
-              <p></p>
-              <p>
-                We envision collaborative AI agents that integrate LLMs, generative models, and biomedical tools to empower scientific research &mdash; from virtual cell simulation and phenotype control to the design of new therapies. Rather than replacing humans, these agents combine human creativity with AI's ability to navigate vast hypothesis spaces, plan discovery workflows, and perform self-assessment to identify knowledge gaps.
-              </p>
-            </td>
-          </tr>
-
-          <!-- Bayesian Inverse Motion Planning (2023) -->
-          <tr>
-            <td style="padding:16px;width:20%;vertical-align:top;text-align:center;min-width:240px">
-              <div class="one" style="margin:0 auto">
-                <img src='images/motion_planning.jpg' width=100%>
-              </div>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:top">
-              <a href="https://ztangent.github.io/assets/pdf/2023-inverse-motion-planning.pdf">
-                <span class="papertitle">Bayesian Inverse Motion Planning for Online Goal Inference in Continuous Domains</span>
-              </a>
-              <br>
-              T. Zhi-Xuan, <strong>Jovana Kondic</strong>, S. Slocum, J. B. Tenenbaum, V. K. Mansinghka, D. Hadfield-Menell
-              <br>
-              <em>ICRA Workshop on Cognitive Modeling in Robot Learning for Adaptive Human-Robot Interactions</em>, 2023
-              <br>
-              <a href="https://ztangent.github.io/assets/pdf/2023-inverse-motion-planning.pdf">paper</a>
-              <p></p>
-              <p>
-                We perform online goal inference and trajectory prediction in continuous domains by modeling agents as approximately Boltzmann-rational motion planners that produce low-cost trajectories while avoiding obstacles. Using a sequential Monte Carlo algorithm, we approximate the full posterior distribution over goals and future trajectories from partial, noisy observations in real time.
-              </p>
-            </td>
-          </tr>
-
-          <!-- Conventions in Human-AI Collaboration (2021) -->
-          <tr>
-            <td style="padding:16px;width:20%;vertical-align:top;text-align:center;min-width:240px">
-              <div class="one" style="margin:0 auto">
-                <img src='images/conventions.jpg' width=100%>
-              </div>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:top">
-              <a href="https://arxiv.org/abs/2104.02871">
-                <span class="papertitle">On the Critical Role of Conventions in Adaptive Human-AI Collaboration</span>
-              </a>
-              <br>
-              A. Shih, A. Sawhney, <strong>Jovana Kondic</strong>, S. Ermon, D. Sadigh
-              <br>
-              <em>ICLR</em>, 2021
-              <br>
-              <a href="https://arxiv.org/abs/2104.02871">paper</a> &nbsp;/&nbsp;
-              <a href="https://iliad.stanford.edu/blog/2021/04/28/conventions-in-multi-agent-collaboration/">blog</a>
-              <p></p>
-              <p>
-                We show that separating task-specific rules from partner-specific conventions is critical for adaptive human-AI collaboration. Our representation-learning framework disentangles these two types of knowledge, enabling zero-shot coordination on new tasks with familiar partners and rapid adaptation to new teammates, with up to 50% performance gains in coordination games including Hanabi.
-              </p>
-            </td>
-          </tr>
-
-
-          </tbody></table>
-
-          <!-- Teaching Section -->
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td colspan="2" style="padding:16px;vertical-align:middle">
-                <h2>Teaching Experience</h2>
-                <p>MIT 9.58: <em>The Science of Intelligence</em> (with Prof. <a href="https://mcgovern.mit.edu/profile/tomaso-poggio/">Tomaso Poggio</a> &amp; Dr. <a href="https://briancheung.github.io/">Brian Cheung</a>), Fall 2024</p>
-              </td>
-            </tr>
-          </tbody></table>
-
-          <!-- Awards Section -->
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td colspan="2" style="padding:16px;vertical-align:middle">
-                <h2>Awards</h2>
-                <p>
-                  <em><a href="https://libraries.mit.edu/opendata/open-data-mit-home/mit-prize/">MIT Prize for Open Data</a>, Honorable Mention</em>, 2026<br>
-                  <em>MIT-IBM Watson AI Lab Graduate Research Assistantship</em>, 2025<br>
-                  <em>Hewlett Packard Fellowship</em>, MIT, 2021<br>
-                  <em>Sigma Xi Honors Society</em>, Princeton, 2021<br>
-                  <em>Stanford Summer Undergraduate Research Fellowship</em>, 2020<br>
-                  <em>Google Science Fair Regional Finalist</em>, 2014
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-
-          <!-- Footer -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:0px">
-                <br>
-                <p style="text-align:right;font-size:small;">
-                  Design based on <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron's website</a>.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-        </td>
-      </tr>
-    </table>
-  </body>
+<head>
+<meta charset="UTF-8">
+<title>Jovana Kondic</title>
+<meta name="author" content="Jovana Kondic">
+<meta name="description" content="Jovana Kondic is a Research Scientist at the MIT-IBM Computing Research Lab within IBM Research, working on multimodal models, synthetic data, AI agents, and human-AI collaboration.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Jovana Kondic">
+<meta property="og:description" content="Research Scientist at the MIT-IBM Computing Research Lab, IBM Research. Multimodal models, synthetic data, AI agents, human-AI collaboration.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jkondic.github.io/">
+<meta property="og:image" content="https://jkondic.github.io/images/profile.jpg">
+<link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+<link rel="preconnect" target="_blank" rel="noopener" href="https://fonts.googleapis.com">
+<link rel="preconnect" target="_blank" rel="noopener" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" target="_blank" rel="noopener" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,300&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" type="text/css" href="stylesheet.css">
+</head>
+<body>
+<header class="hero" id="top">
+<div class="cover"><img src="images/profile.jpg" alt="Jovana Kondic standing in a library reading room, looking up at the vaulted ceiling"><div class="name"><h1>Jovana <span>Kondic</span></h1><nav class="links" aria-label="Links"><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/jovanakondic">LinkedIn</a><a target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=CmAO43YAAAAJ&amp;hl=en">Google Scholar</a><a href="data/JovanaKondic-CV.pdf">CV</a></nav></div></div>
+<div class="intro"><p class="lead">I'm a Research Scientist at the <a target="_blank" rel="noopener" href="https://mitibm.mit.edu/">MIT-IBM Computing Research Lab</a> within IBM Research.</p><div class="more"><p>I received my PhD in Electrical Engineering and Computer Science from <a target="_blank" rel="noopener" href="https://www.csail.mit.edu/">MIT CSAIL</a> in 2026, where I was fortunate to be advised by <a target="_blank" rel="noopener" href="https://audeoliva.com/">Dr. Aude Oliva</a> and mentored by <a target="_blank" rel="noopener" href="https://www.rogerioferis.org/">Dr. Rogerio Feris</a>. Earlier at MIT, I completed my SM, where I had the chance to work with <a target="_blank" rel="noopener" href="https://people.csail.mit.edu/dhm/">Prof. Dylan Hadfield-Menell</a> and <a target="_blank" rel="noopener" href="https://ztangent.github.io/">Prof. Tan Zhi-Xuan</a>.</p><p>Before MIT, I earned my BSE in Electrical Engineering from Princeton University, where I wrote my senior thesis with <a target="_blank" rel="noopener" href="https://saferobotics.princeton.edu/jaime">Prof. Jaime Fern&aacute;ndez Fisac</a>. I was also a Summer Undergraduate Research Fellow at Stanford University, working with <a target="_blank" rel="noopener" href="https://dorsa.fyi/">Prof. Dorsa Sadigh</a>.</p><p>My research spans multimodal models and synthetic data, AI agents, and human-AI collaboration. <a class="jump" href="#research">Learn more &darr;</a></p></div></div>
+</header>
+<nav class="nav" aria-label="Sections"><div class="wrap"><div><a href="#top">About</a><a href="#news">News</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#teaching">Teaching</a><a href="#awards">Awards</a><a href="#media">Media</a></div></div></nav>
+<main class="wrap">
+<section><h2 id="news">News</h2><ul class="rows"><li><span class="when">Sep 2026</span><span class="what">Defended my PhD at MIT!</span></li><li><span class="when">Aug 2026</span><span class="what">Talked about ChartNet with <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=vr6soyP0mh8">Y Combinator</a> at the inaugural YCML at Startup School!</span></li><li><span class="when">Jun 2026</span><span class="what">Our work on ChartNet is featured by the <a target="_blank" rel="noopener" href="https://computing.mit.edu/news/mit-researchers-teach-ai-models-to-interpret-charts/">MIT Schwarzman College of Computing</a>!</span></li><li><span class="when">Nov 2025</span><span class="what">Featured in <a target="_blank" rel="noopener" href="https://news.mit.edu/2025/charting-the-future-of-ai-from-safer-answers-to-faster-thinking-1106">MIT News</a> alongside the fellow IBM interns I worked with over the summer!</span></li><li><span class="when">Oct 2025</span><span class="what">Co-hosted <a target="_blank" rel="noopener" href="https://sites.google.com/view/memvis-iccv2025-workshop/home">The First Workshop on Memory and Vision</a> at ICCV 2025 in Honolulu!</span></li></ul></section>
+<section><h2 id="research">Research</h2>
+<section class="cat"><h3>Multimodal models and synthetic data</h3><p class="catd">Vision-language models and code-guided synthetic data generation for visual reasoning.</p><div class="cards"><article class="card wide"><div class="thumb"><img src="images/chartnet.jpg" alt="" loading="lazy"></div><div><p class="venue">CVPR 2026</p><h4><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2603.27064">ChartNet: A Million-Scale, High-Quality Multimodal Dataset for Robust Chart Understanding</a></h4><p class="authors"><strong>Jovana Kondic</strong>, Pengyuan Li, Dhiraj Joshi, Isaac Sanchez, Ben Wiesel, Shafiq Abedin, Amit Alfassy, Eli Schwartz, Daniel Caraballo, Yagmur Gizem Cinar, Florian Scheidegger, Steven I. Ross, Daniel Karl I. Weidele, Hang Hua, Ekaterina Arutyunova, Roei Herzig, Zexue He, Zihan Wang, Xinyue Yu, Yunfei Zhao, Sicong Jiang, Minghao Liu, Qunshu Lin, Peter Staar, Luis Lastras, Aude Oliva, Rogerio Feris</p><p class="pl"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2603.27064">Paper</a><a target="_blank" rel="noopener" href="https://www.docling.ai/blog/20260612_00_chartnet_dataset/">Blog</a><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=cXgmUj_4TPo">Video</a></p><details><summary>Summary</summary><p>We contribute the largest and most comprehensive chart understanding dataset to date. Using a code-guided synthesis pipeline, we generate 1.5M chart samples each with five aligned modalities: plotting code, rendered image, data table, natural language summary, and QA pairs with reasoning. A rigorous quality-filtering pipeline ensures diversity is not at the expense of visual fidelity. Fine-tuning on ChartNet consistently improves results across benchmarks, and enables small open-source models to outperform GPT-4o and models alike.</p></details></div></article><article class="card"><div class="thumb"><img src="images/granite_vision.jpg" alt="" loading="lazy"></div><div><p class="venue">arXiv 2025</p><h4><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2502.09927">Granite Vision: A Lightweight, Open-Source Multimodal Model for Enterprise Intelligence</a></h4><p class="authors">Granite Vision Team (including <strong>Jovana Kondic</strong> as Core Contributor)</p><p class="pl"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2502.09927">Paper</a><a target="_blank" rel="noopener" href="https://research.ibm.com/blog/granite-vlm">Blog</a></p><details><summary>Summary</summary><p>We release a lightweight, open-source multimodal model built around a 2B-parameter language model, designed for visual document understanding in enterprise settings. Granite Vision achieves strong performance on document extraction from tables, charts, diagrams, and infographics while remaining computationally efficient.</p></details></div></article><article class="card"><div class="thumb"><img src="images/chartgen.jpg" alt="" loading="lazy"></div><div><p class="venue">ICCV 2025 Workshop on Curated Data for Efficient Learning</p><h4><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2507.19492">ChartGen: Scaling Chart Understanding Via Code-Guided Synthetic Chart Generation</a></h4><p class="authors"><strong>Jovana Kondic</strong>, Pengyuan Li, Dhiraj Joshi, Zexue He, Shafiq Abedin, Jennifer Sun, Ben Wiesel, Eli Schwartz, Ahmed Nassar, Bo Wu, Assaf Arbelle, Aude Oliva, Dan Gutfreund, Leonid Karlinsky, Rogerio Feris</p><p class="pl"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2507.19492">Paper</a></p><details><summary>Summary</summary><p>We present a fully automated synthesis pipeline that uses a VLM to reconstruct seed chart images into executable plotting code, then iteratively augments scripts with a code-oriented LLM to generate diverse synthetic chart-image-code pairs at scale. From just 13K seed images, ChartGen produces 222.5K unique chart image-code pairs across 24 chart types and 11 plotting libraries. We release the pipeline, prompts, and dataset to advance chart understanding research.</p></details></div></article></div></section><section class="cat"><h3>AI agents</h3><p class="catd">LLM-powered agents for social simulation and scientific discovery.</p><div class="cards"><article class="card"><div class="thumb"><img src="images/lyfe_agents.jpg" alt="" loading="lazy"></div><div><p class="venue">arXiv 2024</p><h4><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2310.02172">Lyfe Agents: Generative Agents for Low-Cost Real-Time Social Interactions</a></h4><p class="authors">Zhao Kaiya, Michelangelo Naim, <strong>Jovana Kondic</strong>, Manuel Cortes, Jiaxin Ge, Shuying Luo, Guangyu Robert Yang, Andrew Ahn</p><p class="pl"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2310.02172">Paper</a></p><details><summary>Summary</summary><p>We introduce Lyfe Agents, LLM-powered autonomous agents for real-time social interaction in virtual environments. Using an option-action framework, asynchronous self-monitoring, and a prioritized memory system, Lyfe Agents operate at 10&ndash;100x lower computational cost than existing alternatives while maintaining sophisticated social behaviors like collaborative problem-solving.</p></details></div></article><article class="card"><div class="thumb"><img src="images/biomedical_agents.jpg" alt="" loading="lazy"></div><div><p class="venue">Cell 2024</p><h4><a target="_blank" rel="noopener" href="https://www.cell.com/cell/fulltext/S0092-8674(24)01070-5">Empowering Biomedical Discovery with AI Agents</a></h4><p class="authors">Shanghua Gao, Ada Fang, Yepeng Huang, Valentina Giunchiglia, Ayush Noori, Jonathan Richard Schwarz, Yasha Ektefaie, <strong>Jovana Kondic</strong>, Marinka Zitnik</p><p class="pl"><a target="_blank" rel="noopener" href="https://www.cell.com/cell/fulltext/S0092-8674(24)01070-5">Paper</a></p><details><summary>Summary</summary><p>We envision collaborative AI agents that integrate LLMs, generative models, and biomedical tools to empower scientific research &mdash; from virtual cell simulation and phenotype control to the design of new therapies. Rather than replacing humans, these agents combine human creativity with AI's ability to navigate vast hypothesis spaces, plan discovery workflows, and perform self-assessment to identify knowledge gaps.</p></details></div></article></div></section><section class="cat"><h3>Human-AI collaboration</h3><p class="catd">Inferring what people want and coordinating with them.</p><div class="cards"><article class="card"><div class="thumb"><img src="images/conventions.jpg" alt="" loading="lazy"></div><div><p class="venue">ICLR 2021</p><h4><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2104.02871">On the Critical Role of Conventions in Adaptive Human-AI Collaboration</a></h4><p class="authors">Andy Shih, Arjun Sawhney, <strong>Jovana Kondic</strong>, Stefano Ermon, Dorsa Sadigh</p><p class="pl"><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2104.02871">Paper</a><a target="_blank" rel="noopener" href="https://iliad.stanford.edu/blog/2021/04/28/conventions-in-multi-agent-collaboration/">Blog</a></p><details><summary>Summary</summary><p>We show that separating task-specific rules from partner-specific conventions is critical for adaptive human-AI collaboration. Our representation-learning framework disentangles these two types of knowledge, enabling zero-shot coordination on new tasks with familiar partners and rapid adaptation to new teammates, with up to 50% performance gains in coordination games including Hanabi.</p></details></div></article><article class="card"><div class="thumb"><img src="images/motion_planning.jpg" alt="" loading="lazy"></div><div><p class="venue">ICRA 2023 Workshop on Cognitive Modeling in Robot Learning</p><h4><a target="_blank" rel="noopener" href="https://ztangent.github.io/assets/pdf/2023-inverse-motion-planning.pdf">Bayesian Inverse Motion Planning for Online Goal Inference in Continuous Domains</a></h4><p class="authors">Tan Zhi-Xuan, <strong>Jovana Kondic</strong>, Stewart Slocum, Joshua B. Tenenbaum, Vikash K. Mansinghka, Dylan Hadfield-Menell</p><p class="pl"><a target="_blank" rel="noopener" href="https://ztangent.github.io/assets/pdf/2023-inverse-motion-planning.pdf">Paper</a></p><details><summary>Summary</summary><p>We perform online goal inference and trajectory prediction in continuous domains by modeling agents as approximately Boltzmann-rational motion planners that produce low-cost trajectories while avoiding obstacles. Using a sequential Monte Carlo algorithm, we approximate the full posterior distribution over goals and future trajectories from partial, noisy observations in real time.</p></details></div></article></div></section></section>
+<section><h2 id="experience">Experience</h2><ul class="rows"><li><span class="when">2026 &ndash; now</span><span class="what"><strong>IBM Research</strong>, MIT-IBM Computing Research Lab <span class="sub pos">Research Scientist</span></span></li><li><span class="when">2024 &ndash; 2026</span><span class="what"><strong>IBM Research</strong>, MIT-IBM Watson AI Lab <span class="sub pos">Research Intern</span><span class="sub">Led ChartNet with Rogerio Feris and the Granite Vision team</span></span></li><li><span class="when">2023</span><span class="what"><strong>Pillar VC</strong> <span class="sub pos">Venture Research Associate</span><span class="sub">Evaluated investment opportunities in applied machine learning</span></span></li><li><span class="when">2021 &ndash; 2026</span><span class="what"><strong>MIT</strong>, CSAIL <span class="sub pos">PhD and SM in Electrical Engineering and Computer Science</span><span class="sub">PhD thesis with Dr. Aude Oliva (Computational Perception and Cognition Lab)</span><span class="sub">SM thesis with Prof. Dylan Hadfield-Menell (Algorithmic Alignment Group)</span></span></li><li><span class="when">2020</span><span class="what"><strong>Stanford University</strong>, SAIL <span class="sub pos">Summer Undergraduate Research Fellow</span><span class="sub">With Prof. Dorsa Sadigh (ILIAD group)</span></span></li><li><span class="when">2017 &ndash; 2021</span><span class="what"><strong>Princeton University</strong> <span class="sub pos">BSE in Electrical Engineering (w/ certificates in Cognitive Science, Robotics, and ML &amp; Statistics)</span><span class="sub">Senior thesis with Prof. Jaime Fern&aacute;ndez Fisac (Safe Robotics Lab)</span></span></li></ul></section>
+<section><h2 id="teaching">Teaching</h2><ul class="rows"><li><span class="when">Fall 2023</span><span class="what"><strong>MIT 9.58: The Science of Intelligence</strong> <span class="sub">Teaching Assistant, with Prof. <a target="_blank" rel="noopener" href="https://mcgovern.mit.edu/profile/tomaso-poggio/">Tomaso Poggio</a> and Dr. <a target="_blank" rel="noopener" href="https://briancheung.github.io/">Brian Cheung</a></span></span></li></ul></section>
+<section><h2 id="awards">Awards</h2><ul class="rows"><li><span class="when">2026</span><span class="what"><a target="_blank" rel="noopener" href="https://libraries.mit.edu/opendata/open-data-mit-home/mit-prize/">MIT Prize for Open Data</a>, Honorable Mention</span></li><li><span class="when">2025</span><span class="what">MIT-IBM Watson AI Lab Graduate Research Assistantship</span></li><li><span class="when">2021</span><span class="what">Hewlett Packard Fellowship, MIT</span></li><li><span class="when">2021</span><span class="what">Sigma Xi Honors Society, Princeton</span></li><li><span class="when">2020</span><span class="what">Stanford Summer Undergraduate Research Fellowship</span></li><li><span class="when">2014</span><span class="what">Google Science Fair Regional Finalist</span></li></ul></section>
+<section><h2 id="media">Media</h2><ul class="rows"><li><span class="when">Aug 2026</span><span class="what"><strong>Y Combinator</strong> <span class="sub"><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=vr6soyP0mh8">ChartNet: Training Vision-Language Models to Understand Charts</a> (video interview)</span></span></li><li><span class="when">Jun 2026</span><span class="what"><strong>MIT Schwarzman College of Computing</strong> <span class="sub"><a target="_blank" rel="noopener" href="https://computing.mit.edu/news/mit-researchers-teach-ai-models-to-interpret-charts/">MIT researchers teach AI models to interpret charts</a></span></span></li><li><span class="when">Nov 2025</span><span class="what"><strong>MIT News</strong> <span class="sub"><a target="_blank" rel="noopener" href="https://news.mit.edu/2025/charting-the-future-of-ai-from-safer-answers-to-faster-thinking-1106">Charting the future of AI, from safer answers to faster thinking</a></span></span></li><li><span class="when">Oct 2020</span><span class="what"><strong>Stanford Engineering</strong> <span class="sub"><a target="_blank" rel="noopener" href="https://engineering.stanford.edu/news/jovana-kondic-seeks-model-irrational-human-brain">Jovana Kondic seeks to model the irrational human brain</a></span></span></li></ul></section>
+<footer><span>&copy; 2026 Jovana Kondic</span><span>Last updated December 2026</span></footer>
+</main>
+</body>
 </html>

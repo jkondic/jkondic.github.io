@@ -2,6 +2,6 @@
 
 🔗 **[jkondic.github.io](https://jkondic.github.io)**
 
-Personal academic website for Jovana Kondic, PhD student in EECS at MIT.
+Personal website for Jovana Kondic, Research Scientist at the MIT-IBM Computing Research Lab, IBM Research.
 
-Design based on [Jon Barron's website](https://github.com/jonbarron/jonbarron.github.io).
+Plain HTML and CSS: edit `index.html` and `stylesheet.css` directly.
