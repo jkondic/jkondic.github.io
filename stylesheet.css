@@ -65,3 +65,4 @@ h4{margin:0}
 .cat .cards{margin-top:20px}
 .card.wide{grid-column:1/-1;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px;align-items:center}
 @media (max-width:860px){.card.wide{grid-template-columns:1fr}}
+@media (min-width:861px){.hero{min-height:calc(100vh - 49px);min-height:calc(100svh - 49px)}}
