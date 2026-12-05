@@ -82,7 +82,7 @@ footer{margin-top:72px;border-top:1px solid var(--rule);padding:22px 0 48px;font
 .rows .sub{font:400 15px/1.5 var(--body);margin-top:2px}
 .rows .when{position:relative;top:-1px}
 .more{font:400 17px/1.55 var(--display)}
-.news .what{font-weight:300}
+.news .what{font-weight:400;font-size:16px}.news{gap:12px}
 .nav div{font:400 16px/1.3 var(--display);gap:6px 26px}
 .nav .wrap{justify-content:flex-end;min-height:48px;box-sizing:border-box}
 @media (min-width:861px){.hero{min-height:calc(100vh - 49px);min-height:calc(100svh - 49px)}}
